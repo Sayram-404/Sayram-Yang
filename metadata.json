@@ -1,0 +1,5 @@
+{
+  "name": "Copy of TerraCognita 3D",
+  "description": "An interactive 3D Earth explorer powered by Gemini AI. Spin the globe, click to discover country details including climate, mountains, and rivers, or search to visualize natural phenomena.",
+  "requestFramePermissions": []
+}
